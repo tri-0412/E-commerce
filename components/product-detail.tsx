@@ -118,7 +118,7 @@ const ProductDetail = ({ product }: Props) => {
           </Button>
           <p>or</p>
           <Link href="/products">
-            <Button className="bg-gray-100 px-6 py-6 text-md text-blue-600 cursor-pointer">
+            <Button className="bg-gray-200 px-6 py-6 text-md text-blue-600 cursor-pointer">
               Back to Products
             </Button>
           </Link>

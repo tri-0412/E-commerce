@@ -16,7 +16,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-white text-neutral-900 pt-8 pb-6  shadow shadow-gray-800">
+    <footer className="bg-white text-neutral-900 pt-8 pb-6 shadow shadow-gray-800">
       <div className="container mx-auto px-4 sm:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand Section */}
@@ -137,22 +137,21 @@ const Footer = () => {
               Stay Connected
             </h3>
             <ul className="space-y-2 text-neutral-400 text-sm mb-4">
-              <li>
+              <li className="hover:text-blue-400">
                 Email:{" "}
-                <a
-                  href="mailto:support@mycommerce.com"
-                  className="hover:text-blue-400"
-                >
+                <a href="mailto:support@mycommerce.com" className="">
                   tringuyen8826@gmail.com
                 </a>
               </li>
-              <li>
+              <li className="hover:text-blue-400">
                 Phone:{" "}
                 <a href="tel:+84379879508" className="hover:text-blue-400">
                   0379879508
                 </a>
               </li>
-              <li>Address: 123 Nguyễn Huệ, Hồ Chí Minh City, Việt Nam</li>
+              <li className="hover:text-blue-400">
+                Address: 123 Nguyễn Huệ, Hồ Chí Minh City, Việt Nam
+              </li>
             </ul>
             <form
               onSubmit={handleNewsletterSubmit}

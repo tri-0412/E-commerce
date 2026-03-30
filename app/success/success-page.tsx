@@ -241,7 +241,7 @@ export default function SuccessPage() {
               </h3>
               <div className="space-y-2 text-neutral-700">
                 <p>
-                  <strong>Mã Đơn Hàng:</strong> {orderId}
+                  <strong>Mã Đơn Hàng:</strong> {orderId.toUpperCase()}
                 </p>
                 <p>
                   <strong>Ngày Đặt Hàng:</strong>{" "}
